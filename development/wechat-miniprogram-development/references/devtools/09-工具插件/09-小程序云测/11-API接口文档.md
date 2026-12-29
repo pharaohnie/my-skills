@@ -1,0 +1,11 @@
+# [API接口文档](https://developers.weixin.qq.com/miniprogram/dev/devtools/minitest/api_exe.html)
+
+- [接口说明](https://developers.weixin.qq.com/miniprogram/dev/devtools/minitest/api_exe.html)
+- [测试账号](https://developers.weixin.qq.com/miniprogram/dev/devtools/minitest/api_account.html)
+- [测试任务](https://developers.weixin.qq.com/miniprogram/dev/devtools/minitest/api_plan.html)
+- [质检任务](https://developers.weixin.qq.com/miniprogram/dev/devtools/minitest/api_union_plan.html)
+- [测试计划](https://developers.weixin.qq.com/miniprogram/dev/devtools/minitest/api_test_plan.html)
+- [测试用例](https://developers.weixin.qq.com/miniprogram/dev/devtools/minitest/api_case.html)
+- [图片对比](https://developers.weixin.qq.com/miniprogram/dev/devtools/minitest/api_image_diff.html)
+- [上传SourceMap](https://developers.weixin.qq.com/miniprogram/dev/devtools/minitest/api_source.html)
+- [获取机型列表](https://developers.weixin.qq.com/miniprogram/dev/devtools/minitest/api_device.html)

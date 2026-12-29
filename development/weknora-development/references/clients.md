@@ -1,0 +1,11 @@
+# [客户端](https://weknora.weixin.qq.com/docs/05-clients/01-frontend.html)
+
+- [Web 前端](https://weknora.weixin.qq.com/docs/05-clients/01-frontend.html)
+- [WeKnora CLI](https://weknora.weixin.qq.com/docs/05-clients/02-cli.html)
+- [Go SDK](https://weknora.weixin.qq.com/docs/05-clients/03-go-sdk.html)
+- [微信小程序客户端](https://weknora.weixin.qq.com/docs/05-clients/04-miniprogram.html)
+- [桌面客户端](https://weknora.weixin.qq.com/docs/05-clients/05-desktop.html)
+- [Chrome 插件](https://weknora.weixin.qq.com/docs/05-clients/06-chrome-extension.html)
+- [Claw Skill](https://weknora.weixin.qq.com/docs/05-clients/07-claw-skill.html)
+- [DeepSeek Harness 插件](https://weknora.weixin.qq.com/docs/05-clients/08-deepseek-harness.html)
+- [本机浏览器接入与部署](https://weknora.weixin.qq.com/docs/05-clients/09-local-browser.html)

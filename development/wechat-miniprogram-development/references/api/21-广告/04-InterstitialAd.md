@@ -1,0 +1,11 @@
+# [InterstitialAd](https://developers.weixin.qq.com/miniprogram/dev/api/ad/InterstitialAd.html)
+
+- [InterstitialAd.destroy](https://developers.weixin.qq.com/miniprogram/dev/api/ad/InterstitialAd.destroy.html)
+- [InterstitialAd.load](https://developers.weixin.qq.com/miniprogram/dev/api/ad/InterstitialAd.load.html)
+- [InterstitialAd.offClose](https://developers.weixin.qq.com/miniprogram/dev/api/ad/InterstitialAd.offClose.html)
+- [InterstitialAd.offError](https://developers.weixin.qq.com/miniprogram/dev/api/ad/InterstitialAd.offError.html)
+- [InterstitialAd.offLoad](https://developers.weixin.qq.com/miniprogram/dev/api/ad/InterstitialAd.offLoad.html)
+- [InterstitialAd.onClose](https://developers.weixin.qq.com/miniprogram/dev/api/ad/InterstitialAd.onClose.html)
+- [InterstitialAd.onError](https://developers.weixin.qq.com/miniprogram/dev/api/ad/InterstitialAd.onError.html)
+- [InterstitialAd.onLoad](https://developers.weixin.qq.com/miniprogram/dev/api/ad/InterstitialAd.onLoad.html)
+- [InterstitialAd.show](https://developers.weixin.qq.com/miniprogram/dev/api/ad/InterstitialAd.show.html)

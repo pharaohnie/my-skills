@@ -1,0 +1,4 @@
+interface:
+  display_name: "需求口径对齐"
+  short_description: "只读检查项目现状，分轮澄清业务规则、界面文案与改动范围"
+  default_prompt: "使用 $requirement-alignment 先只读检查项目，和我对齐需求，列出改动和不改的范围，等我确认后再动手。"

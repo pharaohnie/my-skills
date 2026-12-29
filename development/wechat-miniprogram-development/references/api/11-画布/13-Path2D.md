@@ -1,0 +1,12 @@
+# [Path2D](https://developers.weixin.qq.com/miniprogram/dev/api/canvas/Path2D.html)
+
+- [Path2D.addPath](https://developers.weixin.qq.com/miniprogram/dev/api/canvas/Path2D.addPath.html)
+- [Path2D.arc](https://developers.weixin.qq.com/miniprogram/dev/api/canvas/Path2D.arc.html)
+- [Path2D.arcTo](https://developers.weixin.qq.com/miniprogram/dev/api/canvas/Path2D.arcTo.html)
+- [Path2D.bezierCurveTo](https://developers.weixin.qq.com/miniprogram/dev/api/canvas/Path2D.bezierCurveTo.html)
+- [Path2D.closePath](https://developers.weixin.qq.com/miniprogram/dev/api/canvas/Path2D.closePath.html)
+- [Path2D.ellipse](https://developers.weixin.qq.com/miniprogram/dev/api/canvas/Path2D.ellipse.html)
+- [Path2D.lineTo](https://developers.weixin.qq.com/miniprogram/dev/api/canvas/Path2D.lineTo.html)
+- [Path2D.moveTo](https://developers.weixin.qq.com/miniprogram/dev/api/canvas/Path2D.moveTo.html)
+- [Path2D.quadraticCurveTo](https://developers.weixin.qq.com/miniprogram/dev/api/canvas/Path2D.quadraticCurveTo.html)
+- [Path2D.rect](https://developers.weixin.qq.com/miniprogram/dev/api/canvas/Path2D.rect.html)

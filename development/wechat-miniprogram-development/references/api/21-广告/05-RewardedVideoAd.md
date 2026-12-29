@@ -1,0 +1,11 @@
+# [RewardedVideoAd](https://developers.weixin.qq.com/miniprogram/dev/api/ad/RewardedVideoAd.html)
+
+- [RewardedVideoAd.destroy](https://developers.weixin.qq.com/miniprogram/dev/api/ad/RewardedVideoAd.destroy.html)
+- [RewardedVideoAd.load](https://developers.weixin.qq.com/miniprogram/dev/api/ad/RewardedVideoAd.load.html)
+- [RewardedVideoAd.offClose](https://developers.weixin.qq.com/miniprogram/dev/api/ad/RewardedVideoAd.offClose.html)
+- [RewardedVideoAd.offError](https://developers.weixin.qq.com/miniprogram/dev/api/ad/RewardedVideoAd.offError.html)
+- [RewardedVideoAd.offLoad](https://developers.weixin.qq.com/miniprogram/dev/api/ad/RewardedVideoAd.offLoad.html)
+- [RewardedVideoAd.onClose](https://developers.weixin.qq.com/miniprogram/dev/api/ad/RewardedVideoAd.onClose.html)
+- [RewardedVideoAd.onError](https://developers.weixin.qq.com/miniprogram/dev/api/ad/RewardedVideoAd.onError.html)
+- [RewardedVideoAd.onLoad](https://developers.weixin.qq.com/miniprogram/dev/api/ad/RewardedVideoAd.onLoad.html)
+- [RewardedVideoAd.show](https://developers.weixin.qq.com/miniprogram/dev/api/ad/RewardedVideoAd.show.html)

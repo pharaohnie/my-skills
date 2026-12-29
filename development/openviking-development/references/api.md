@@ -1,0 +1,22 @@
+# [API 参考](https://docs.openviking.ai/zh/reference/api/overview)
+
+## HTTP API 与 SDK
+
+- [HTTP API 与 SDK 约定](https://docs.openviking.ai/zh/reference/api/overview)
+- [资源与 Watch API](https://docs.openviking.ai/zh/reference/api/resources)
+- [内容 API](https://docs.openviking.ai/zh/reference/api/content)
+- [文件系统与 WebDAV API](https://docs.openviking.ai/zh/reference/api/filesystem)
+- [检索 API](https://docs.openviking.ai/zh/reference/api/retrieval)
+- [会话 API](https://docs.openviking.ai/zh/reference/api/sessions)
+- [记忆与 Agent 进化 API](https://docs.openviking.ai/zh/reference/api/memory)
+- [技能 API](https://docs.openviking.ai/zh/reference/api/skills)
+- [MCP 与实时上下文](https://docs.openviking.ai/zh/reference/api/live-context-and-mcp)
+- [规则 API（Beta）](https://docs.openviking.ai/zh/reference/api/rules)
+- [快照 API](https://docs.openviking.ai/zh/reference/api/snapshots)
+- [OVPack 与 Assets API](https://docs.openviking.ai/zh/reference/api/ovpack)
+- [管理 API](https://docs.openviking.ai/zh/reference/api/admin)
+- [ACL API](https://docs.openviking.ai/zh/reference/api/acl)
+- [隐私配置 API](https://docs.openviking.ai/zh/reference/api/privacy)
+- [系统状态、任务与可观测 API](https://docs.openviking.ai/zh/reference/api/system-and-ops)
+- [OpenViking 上下文 API 管理接口](https://docs.openviking.ai/zh/reference/api/gateway)
+- [Agent Runtime 与 VikingBot API](https://docs.openviking.ai/zh/reference/api/agents-and-bot)

@@ -1,0 +1,11 @@
+# [Type](https://developers.weixin.qq.com/miniprogram/dev/reference/xr-frame/api/modules.html#tcamerabackground)
+
+- [RaycastDesc](https://developers.weixin.qq.com/miniprogram/dev/reference/xr-frame/api/modules.html#RaycastDesc)
+- [TCameraBackground](https://developers.weixin.qq.com/miniprogram/dev/reference/xr-frame/api/modules.html#TCameraBackground)
+- [TDirection](https://developers.weixin.qq.com/miniprogram/dev/reference/xr-frame/api/modules.html#TDirection)
+- [TEventCallback](https://developers.weixin.qq.com/miniprogram/dev/reference/xr-frame/api/modules.html#TEventCallback)
+- [TTrackMode](https://developers.weixin.qq.com/miniprogram/dev/reference/xr-frame/api/modules.html#TTrackMode)
+- [Texture](https://developers.weixin.qq.com/miniprogram/dev/reference/xr-frame/api/modules.html#Texture)
+- [UniformBlock](https://developers.weixin.qq.com/miniprogram/dev/reference/xr-frame/api/modules.html#UniformBlock)
+- [UniformDescriptor](https://developers.weixin.qq.com/miniprogram/dev/reference/xr-frame/api/modules.html#UniformDescriptor)
+- [VertexLayout](https://developers.weixin.qq.com/miniprogram/dev/reference/xr-frame/api/modules.html#VertexLayout)

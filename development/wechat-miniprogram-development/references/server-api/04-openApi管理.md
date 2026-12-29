@@ -1,0 +1,10 @@
+# [openApi管理](https://developers.weixin.qq.com/miniprogram/dev/server/API/openApi-mgnt/)
+
+- [查询API调用额度](https://developers.weixin.qq.com/miniprogram/dev/server/API/openApi-mgnt/api_getapiquota.html)
+- [重置API调用次数](https://developers.weixin.qq.com/miniprogram/dev/server/API/openApi-mgnt/api_clearquota.html)
+- [重置指定API调用次数](https://developers.weixin.qq.com/miniprogram/dev/server/API/openApi-mgnt/api_clearapiquota.html)
+- [使用AppSecret重置API调用次数](https://developers.weixin.qq.com/miniprogram/dev/server/API/openApi-mgnt/api_clearquotabyappsecret.html)
+- [查询rid信息](https://developers.weixin.qq.com/miniprogram/dev/server/API/openApi-mgnt/api_getridinfo.html)
+- [网络通信检测](https://developers.weixin.qq.com/miniprogram/dev/server/API/openApi-mgnt/api_callbackcheck.html)
+- [获取微信API服务器IP](https://developers.weixin.qq.com/miniprogram/dev/server/API/openApi-mgnt/api_getapidomainip.html)
+- [获取微信推送服务器IP](https://developers.weixin.qq.com/miniprogram/dev/server/API/openApi-mgnt/api_getcallbackip.html)

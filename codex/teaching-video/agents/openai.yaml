@@ -1,0 +1,4 @@
+interface:
+  display_name: "系列教学视频"
+  short_description: "按教材制作教学视频，沿用首片风格，支持豆包配音、字幕和四代理审校修复"
+  default_prompt: "使用 $teaching-video 根据教材制作指定章节的视频，先检查首片，保持系列风格，完成配音、字幕、四代理整片审校、自动修复和重新验收。"

@@ -1,0 +1,12 @@
+# [AR追踪器(ARTracker)](https://developers.weixin.qq.com/miniprogram/dev/reference/xr-frame/component/ar/tracker.html)
+
+- [2D Marker(Marker)](https://developers.weixin.qq.com/miniprogram/dev/reference/xr-frame/component/ar/tracker.html#%E4%BA%8C%E7%BB%B4Marker)
+- [3D Marker(Marker)](https://developers.weixin.qq.com/miniprogram/dev/reference/xr-frame/component/ar/tracker.html#%E4%B8%89%E7%BB%B4Marker)
+- [OSD Marker(OSD)](https://developers.weixin.qq.com/miniprogram/dev/reference/xr-frame/component/ar/tracker.html#OSD)
+- [平面识别(Plane)](https://developers.weixin.qq.com/miniprogram/dev/reference/xr-frame/component/ar/tracker.html#Plane)
+- [平面识别结合Marker(Plane)](https://developers.weixin.qq.com/miniprogram/dev/reference/xr-frame/component/ar/tracker.html#PlaneMarker)
+- [3自由度(threeDof)](https://developers.weixin.qq.com/miniprogram/dev/reference/xr-frame/component/ar/tracker.html#threeDof)
+- [人脸识别(Face)](https://developers.weixin.qq.com/miniprogram/dev/reference/xr-frame/component/ar/tracker.html#Face)
+- [躯体识别(Body)](https://developers.weixin.qq.com/miniprogram/dev/reference/xr-frame/component/ar/tracker.html#Body)
+- [人手识别(Hand)](https://developers.weixin.qq.com/miniprogram/dev/reference/xr-frame/component/ar/tracker.html#Hand)
+- [获取追踪状态(TrackState)](https://developers.weixin.qq.com/miniprogram/dev/reference/xr-frame/component/ar/tracker.html#%E8%8E%B7%E5%8F%96%E8%BF%BD%E8%B8%AA%E7%8A%B6%E6%80%81)

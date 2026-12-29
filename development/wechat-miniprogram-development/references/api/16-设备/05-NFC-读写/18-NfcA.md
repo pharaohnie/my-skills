@@ -1,0 +1,10 @@
+# [NfcA](https://developers.weixin.qq.com/miniprogram/dev/api/device/nfc/NfcA.html)
+
+- [NfcA.close](https://developers.weixin.qq.com/miniprogram/dev/api/device/nfc/NfcA.close.html)
+- [NfcA.connect](https://developers.weixin.qq.com/miniprogram/dev/api/device/nfc/NfcA.connect.html)
+- [NfcA.getAtqa](https://developers.weixin.qq.com/miniprogram/dev/api/device/nfc/NfcA.getAtqa.html)
+- [NfcA.getMaxTransceiveLength](https://developers.weixin.qq.com/miniprogram/dev/api/device/nfc/NfcA.getMaxTransceiveLength.html)
+- [NfcA.getSak](https://developers.weixin.qq.com/miniprogram/dev/api/device/nfc/NfcA.getSak.html)
+- [NfcA.isConnected](https://developers.weixin.qq.com/miniprogram/dev/api/device/nfc/NfcA.isConnected.html)
+- [NfcA.setTimeout](https://developers.weixin.qq.com/miniprogram/dev/api/device/nfc/NfcA.setTimeout.html)
+- [NfcA.transceive](https://developers.weixin.qq.com/miniprogram/dev/api/device/nfc/NfcA.transceive.html)
