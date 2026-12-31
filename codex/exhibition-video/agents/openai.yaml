@@ -1,4 +1,4 @@
 interface:
   display_name: "展会宣传片制作与交叉审片"
-  short_description: "从产品代码和介绍提炼展会故事，用多代理核验声音、动态画面和产品事实"
+  short_description: "多代理调研与审片，集成火山 Seed Audio 1.5 配音、配乐和音效"
   default_prompt: "用 $exhibition-video 调研产品和展台观众，制作适合循环播放的宣传片，并用多个独立代理交叉审片。"
