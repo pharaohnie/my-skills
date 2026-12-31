@@ -3,9 +3,11 @@ name: swarm-3x3-delivery
 description: >-
   Run a decoupled, high-rigor delivery workflow using a swarm: three rounds of
   read-only research, phased implementation, three rounds of read-only review
-  with rotated skeptical cross-checking, and minimal targeted fixes. Use when
-  the user asks to deliver a complex feature, cross-layer abstraction, or
-  high-risk refactor with swarm collaboration and strict verification.
+  with rotated skeptical cross-checking, and minimal targeted fixes, with three
+  mandatory user-confirmation checkpoints (before implementation, after
+  implementation, and after the three-round review). Use when the user asks to
+  deliver a complex feature, cross-layer abstraction, or high-risk refactor
+  with swarm collaboration and strict verification.
 ---
 
 # Swarm 3x3 Delivery
@@ -25,6 +27,10 @@ description: >-
 4. **成员复用与换岗**：默认保留同一批热上下文成员并沿用当前模型；只有需要「反回音室」新鲜视角或交叉质疑时才换岗或增员。
 5. **证据与反作弊**：每条结论必须带精确路径、符号名、行号或命令输出，指不出就标「待确认」；禁止用放宽类型、忽略 lint、跳过或弱化测试制造假绿灯。
 6. **提交授权红线**：只读 git 命令随时可跑；任何写操作（`add`/`commit`/`push`/`rm`/`checkout` 等）必须先贴变更文件清单并获用户明确授权，排除无关的既有改动。
+7. **三处强制停止点（严禁全自动穿透）**：本流程不是全自动一次跑完的流水线，必须在以下 3 个节点**强制停下汇报并等待用户明确指令**，未经用户确认严禁跨入下一阶段（除非用户在当次任务中显式要求跳过某个停止点）：
+   - **停止点 1（实施前）**：Stage A 三轮只读调研结束后，提交施工蓝图与实施计划，停下等用户批准再改代码。
+   - **停止点 2（实施后）**：Stage B 分期实施与全量验收结束后，提交变更摘要、验证结果与 walkthrough，停下等用户确认再启动 Stage C。
+   - **停止点 3（三轮只读审核后）**：Stage C 三轮只读审核与行级备修签核结束后，提交终裁清单与修复计划，停下等用户批准再进入 Stage D。
 
 ---
 
@@ -32,11 +38,11 @@ description: >-
 
 ```text
 Stage A: 3 轮只读蜂群调研 (R1 摸底与方案对抗 -> R2 证据拍板与补盲 -> R3 施工蓝图与横向签核)
-   ↓  [/plan 审批门禁]
+   ↓  [🛑 停止点 1：实施前 — 汇报施工蓝图与计划，暂停等待用户批准]
 Stage B: 分期实施 (Phase 0 前置契约测试 -> Phase 1 共享核心 -> Phase 2 消费方 -> Phase 3 底层域)
-   ↓
+   ↓  [🛑 停止点 2：实施后 — 汇报实施验收与 walkthrough，暂停等待用户确认]
 Stage C: 3 轮只读蜂群审核 (R1 并发挑刺 -> R2 交叉换岗去伪 -> R3 行级备修签核)
-   ↓  [/plan 审批门禁]
+   ↓  [🛑 停止点 3：三轮只读审核后 — 汇报终裁清单与行级修复计划，暂停等待用户批准]
 Stage D: 最小精准修复 -> 全量终验 -> walkthrough & 交付清单
 ```
 
@@ -63,13 +69,13 @@ Stage D: 最小精准修复 -> 全量终验 -> walkthrough & 交付清单
    - 视觉/样式/代码规范锚点（若有前端）
    - 重构三扫基线（静态引用、动态加载、运行时拼名）与依赖影响核查
    - 安全隔离前提下的只读基线测试与类型检查结果（记录退出码、通过数与既有问题）
-2. 交 **验证员** 横向对表，专门抓 **跨稿命名/字段漂移、重复定义、契约方法名对不上、以及分期编译断层**（例如第 1 期删旧文件却排到第 2 期改调用方）。修清后即可进 Stage B。
+2. 交 **验证员** 横向对表，专门抓 **跨稿命名/字段漂移、重复定义、契约方法名对不上、以及分期编译断层**（例如第 1 期删旧文件却排到第 2 期改调用方）。修清后**触发停止点 1（实施前）**：汇总蓝图与实施计划汇报用户并停下等待批准，严禁直接进入 Stage B 改动代码。
 
 ---
 
 ## Stage B：分期实施
 
-1. **计划门禁**：先写出实施计划（推荐 `/plan`），写明目标、默认取舍、既有基线（明确不混入本轮）、各期变更清单与验证步骤，等用户批准后再改仓库代码。
+1. **🛑 停止点 1（实施前门禁）**：先写出实施计划（推荐 `/plan`），写明目标、默认取舍、既有基线（明确不混入本轮）、各期变更清单与验证步骤，**暂停执行并等用户明确批准后再改仓库代码**。
 2. **推荐分期顺序**（每期单独可编译、可验收、可回滚）：
    - `Phase 0`：前置契约测试与响应/错误体基线快照（零生产代码改动）
    - `Phase 1`：纯共享契约、算法/工具收口、清理确认零引用的死文件
@@ -80,6 +86,7 @@ Stage D: 最小精准修复 -> 全量终验 -> walkthrough & 交付清单
    - 同一检查连续修复 **2 次** 仍失败时，立刻停下报告完整报错与假设。
    - 确认无外部消费者且符合仓库惯例时，直接改调用方并删旧路径，不留死兼容层或无意义转发。
    - 完工后跑一遍重构三扫、依赖变更检查（如工具提示 `PARTIAL RESULT` 须如实报告）与全量验收，生成 walkthrough 并列出需人工/浏览器手测的清单。
+4. **🛑 停止点 2（实施后门禁）**：全量验收完成后，向用户汇报各期变更摘要、验证命令与真实结果、walkthrough 及人工手测清单，**立刻暂停执行并等待用户确认**；未经用户明确指令，不得自动启动 Stage C 三轮只读审核。
 
 ---
 
@@ -110,13 +117,13 @@ Stage D: 最小精准修复 -> 全量终验 -> walkthrough & 交付清单
    - 贴出精确行号、前后对照代码与全部引用点
    - 核实交互/样式/光标/权限/副作用
    - 若涉及测试造数，提前查清**非延迟外键插入顺序、检查约束（长度/枚举/非空）、临时目录与环境变量恢复**
-2. 交 **验证员** 最后签核易踩坑点，给出可直接动手的修复单与验收命令。
+2. 交 **验证员** 最后签核易踩坑点，给出可直接动手的修复单与验收命令。签核完成后**触发停止点 3（三轮只读审核后）**：向用户汇报终裁清单与修复计划并停下等待批准，严禁直接进入 Stage D 改动代码。
 
 ---
 
 ## Stage D：最小精准修复与终验
 
-1. **计划门禁**：写出精简修复计划（推荐 `/plan`），严格只列 R3 签核的文件，绝不把 R2 已驳回项或既有基线顺手混进来。
+1. **🛑 停止点 3（三轮只读审核后门禁）**：写出精简修复计划（推荐 `/plan`），严格只列 R3 签核的文件与问题，绝不把 R2 已驳回项或既有基线顺手混进来；**暂停执行并等用户明确批准（或指定采纳项）后再动手修改**。
 2. **修复与终验**：
    - 获批后一次应用修改，跑全量构建/类型检查/测试/lint，目标零报错、零新增警告。
    - 检查 `git status --short`，留意是否有调研/核实阶段遗留的未跟踪临时文件；发现后提醒用户处理，不擅自删除或打包提交。
