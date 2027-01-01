@@ -1,4 +1,4 @@
 interface:
   display_name: "3×3 蜂群交付"
-  short_description: "通过三轮调研、分期实施和三轮独立交叉审核交付复杂变更"
-  default_prompt: "使用 $swarm-3x3-delivery 协调子代理完成这项复杂变更，先做三轮只读调研并给出分期计划。"
+  short_description: "多代理分期交付复杂变更，在实施前、实施后和三轮只读审核后暂停确认"
+  default_prompt: "使用 $swarm-3x3-delivery 协调子代理完成这项复杂变更，在实施前、实施后和三轮只读审核结束后分别停下，等我确认再继续。"
